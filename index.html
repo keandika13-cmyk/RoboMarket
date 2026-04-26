@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RoboMarket</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>RoboMarket</h1>
+  <button onclick="toggleDarkMode()">Dark Mode</button>
+</header>
+
+<section class="hero">
+  <h2>Marketplace Roblox Indonesia</h2>
+  <p>Beli Robux, akun, dan item Roblox.</p>
+</section>
+
+<section class="admin-login">
+  <h2>Login Admin</h2>
+
+  <input type="text" id="username" placeholder="Username">
+  <input type="password" id="password" placeholder="Password">
+  <input type="text" id="secret" placeholder="Secret Key">
+
+  <button onclick="loginAdmin()">Login</button>
+
+  <p id="loginStatus"></p>
+</section>
+
+<section class="products">
+  <h2>Produk Roblox</h2>
+
+  <div class="product-card">
+    <img src="https://placehold.co/300x200?text=100+Robux">
+
+    <h3>100 Robux</h3>
+
+    <p>Harga: Rp 15.000</p>
+    <p>Stok: <span id="stock1">20</span></p>
+
+    <button onclick="buyProduct('100 Robux')">
+      Beli
+    </button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://placehold.co/300x200?text=Blox+Fruits">
+
+    <h3>Blox Fruits Account</h3>
+
+    <p>Harga: Rp 85.000</p>
+    <p>Stok: <span id="stock2">5</span></p>
+
+    <button onclick="buyProduct('Blox Fruits Account')">
+      Beli
+    </button>
+  </div>
+</section>
+
+<section class="payment">
+  <h2>Pembayaran QRIS</h2>
+
+  <img
+    src="qris.png"
+    class="qris"
+  >
+
+  <p>Scan QRIS untuk membayar.</p>
+</section>
+
+<section class="upload-proof">
+  <h2>Upload Bukti Bayar</h2>
+
+  <input type="file">
+
+  <button onclick="verifyPayment()">
+    Upload Bukti
+  </button>
+
+  <p id="paymentStatus"></p>
+</section>
+
+<section class="chat">
+  <h2>Live Chat Seller</h2>
+
+  <div id="chatBox" class="chat-box">
+    <div class="seller-msg">
+      Halo kak, stok ready.
+    </div>
+  </div>
+
+  <input type="text" id="chatInput" placeholder="Ketik pesan...">
+
+  <button onclick="sendMessage()">
+    Kirim
+  </button>
+
+  <div class="contact-buttons">
+    <a href="https://wa.me/6283169338631" target="_blank">
+      WhatsApp Seller
+    </a>
+
+    <a href="https://discord.gg/kNxWDF7dx" target="_blank">
+      Discord Seller
+    </a>
+  </div>
+</section>
+
+<section class="stats">
+  <h2>Statistik Penjualan</h2>
+
+  <p>Total Penjualan: Rp 2.150.000</p>
+  <p>Total Pembeli: 87</p>
+  <p>Produk Terlaris: 100 Robux</p>
+</section>
+
+<section class="admin-panel" id="adminPanel">
+  <h2>Admin Panel</h2>
+
+  <input type="number" id="newStock" placeholder="Edit stok produk 1">
+
+  <button onclick="updateStock()">
+    Update Stok
+  </button>
+
+  <input type="file">
+
+  <button>
+    Upload Produk
+  </button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
